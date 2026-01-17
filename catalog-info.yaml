@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: admin
+  namespace: default
+spec:
+  type: team
+  profile:
+    displayName: Administrators
+  children: []
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: Agustiniano
+  namespace: default
+spec:
+  profile:
+    displayName: Agustiniano
+  memberOf:
+    - group:default/admin
